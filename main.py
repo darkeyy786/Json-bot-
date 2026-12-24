@@ -54,10 +54,10 @@ except ImportError:
 # =============================================================================
 # 1. CONFIGURATION
 # =============================================================================
-BOT_TOKEN = "9001004408:AAEIc2imUJKh_g0hVVMYgLLOks7S2FoAcFg"
-OWNER_ID = 9271598391
+BOT_TOKEN = "9218194913:AAEKihCqqDYzdU40sfWBY2Fpl3nNNAJnA2M"
+OWNER_ID = 8273971897,8397277454
 ZAPUPI_API_KEY = "zap56e92bc812c66cb08342405da8ad7ad4"
-DEFAULT_UPI_ID = "syedafnx@ptyes"
+DEFAULT_UPI_ID = "pt683983@okaxis"
 
 # ZapUPI API Endpoints
 ZAPUPI_CREATE_ORDER_URL = "https://pay.zapupi.com/api/create-order"
