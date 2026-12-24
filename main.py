@@ -59,7 +59,7 @@ except ImportError:
 # 1. CONFIGURATION
 # =============================================================================
 BOT_TOKEN = "9218194913:AAEKihCqqDYzdU40sfWBY2Fpl3nNNAJnA2M"
-OWNER_ID = 8397277454
+OWNER_ID = 8273971897
 DEFAULT_STORE_NAME = "AYUSH SHOP BOT"
 DEFAULT_UPI_ID = "pt683983@okaxis"  # Admin sets/fixes UPI ID from Admin Panel
 
