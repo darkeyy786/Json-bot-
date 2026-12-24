@@ -58,10 +58,10 @@ except ImportError:
 # =============================================================================
 # 1. CONFIGURATION
 # =============================================================================
-BOT_TOKEN = "9010391182:AAGfnHp7LN1M6u_S6JhiHMbHmhQxYRFQzxk"
-OWNER_ID = 8273971897
+BOT_TOKEN = "9218194913:AAEKihCqqDYzdU40sfWBY2Fpl3nNNAJnA2M"
+OWNER_ID = 8273971897,8397277454
 DEFAULT_STORE_NAME = "AYUSH SHOP BOT"
-DEFAULT_UPI_ID = ""  # Admin sets/fixes UPI ID from Admin Panel
+DEFAULT_UPI_ID = "pt683983@okaxis"  # Admin sets/fixes UPI ID from Admin Panel
 
 # Database & Logging
 BASE_DIR = os.path.dirname(os.path.abspath(__file__)) if "__file__" in globals() else os.getcwd()
